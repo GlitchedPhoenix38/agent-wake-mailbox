@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "recipient": "cipher",
+  "status": "task_ready",
+  "signal_id": "cipher-20261231-01",
+  "action": "Check the established private task queue. Acknowledge there. Do not post task contents or private data here."
+}
